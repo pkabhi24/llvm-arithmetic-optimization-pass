@@ -1,0 +1,34 @@
+# CMake build directory
+/build/
+
+# Generated LLVM IR
+tests/optimized.ll
+tests/arithmetic_cases_optimized.ll
+examples/*.ll
+
+# Compiled binaries and libraries
+*.o
+*.so
+*.a
+*.out
+
+# Generated assembly
+*.s
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
