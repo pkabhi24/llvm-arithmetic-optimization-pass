@@ -256,9 +256,3 @@ Compiler Engineer
 
 GitHub: https://github.com/pkabhi24
 
-## Disclaimer
-
-This is an independent educational compiler engineering project.
-
-It is not affiliated with or endorsed by the LLVM project
-or Qualcomm.
